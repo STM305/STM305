@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Your Name</h1>
+  <h1>Shane Miller</h1>
   <p><strong>Entry-Level IAM Analyst &amp; Microsoft Identity Builder</strong></p>
   <p>
     Focusing on least-privilege access across Azure, Microsoft Entra ID, and Active Directory,
